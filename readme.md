@@ -1,16 +1,35 @@
 # Reglamento del Servicio de Aficionados a las Radiocomunicaciones (Chile)
 
-**Chuleta de estudio para el examen de Subtel, disponible tambien en PDF en esta misma pagina**
+**Chuleta de estudio para el examen de Subtel**
 
-> **Revisada el 14-nov-2026 y recotejada el 18-nov-2026** contra:
+[Descargar en PDF](chuleta-radioaficionados-chile-actualizada.pdf)
+
+> **Revisada el 14-nov-2026 y recotejada el 28-nov-2026** contra:
 > - el texto consolidado del D.S. 523 (BCN, última versión del 21-jun-2013, con las anotaciones del D.S. 213),
 > - la Res. Ex. 2.620 de 2023 (norma de exámenes, D.O. 19-dic-2023) y las Res. Ex. 175 y 176 de 2014,
-> - el banco de preguntas oficial actualizado al 6-dic-2020,
-> - la página de Subtel (actualizada el 4-nov-2026) y la ficha de ChileAtiende.
+> - el banco de preguntas oficial actualizado al 6-dic-2020 (Apéndice A completo) y la guía del examen de Subtel (2025),
+> - la página de Subtel (actualizada el 23-nov-2026) y la ficha de ChileAtiende.
 >
 > **Si estudiaste con material anterior a 2013** (banco de 2007 o apuntes viejos), ve primero a la sección 11: varias reglas cambiaron.
 
-**Contenido:** 0 Marco normativo · 1 Lo básico · 2 Categorías · 3 Licencias · 4 Permisos y estaciones · 5 Operación y prohibiciones · 6 Distintivos · 7 Organizaciones · 8 Redes de emergencia · 9 Subtel y sanciones · 10 El examen · 11 Qué cambió y qué verificar · 12 Repaso rápido
+## Contenido
+
+- [0. Marco normativo](#0-marco-normativo)
+- [1. Lo básico](#1-lo-básico-arts-1-a-7)
+- [2. Categorías](#2-categorías)
+- [3. Licencias](#3-licencias-vigencia-renovación-extinción)
+- [4. Permisos y estaciones](#4-permisos-y-estaciones-arts-20-a-34)
+- [5. Operación y prohibiciones](#5-operación-y-prohibiciones-arts-35-a-42)
+- [6. Distintivos](#6-distintivos-de-llamada-arts-43-a-46)
+- [7. Organizaciones](#7-organizaciones-arts-47-a-52)
+- [8. Redes de emergencia](#8-redes-de-emergencia-arts-53-y-54)
+- [9. Subtel y sanciones](#9-subtel-infracciones-y-sanciones-arts-55-a-59)
+- [10. El examen](#10-el-examen-según-subtel-2026)
+- [11. Qué cambió y qué verificar](#11-qué-cambió-y-qué-verificar)
+- [12. Repaso rápido](#12-repaso-rápido)
+- [13. Fuentes consultadas](#13-fuentes-consultadas)
+- [14. Enlaces útiles](#14-enlaces-útiles)
+- [15. Agradecimientos](#15-Agradecimientos)
 
 ---
 
@@ -21,7 +40,7 @@
 | Ley N° 18.168 (1982) | Ley General de Telecomunicaciones. Base de todo |
 | **D.S. 523 de 2006** (D.O. 27-ene-2007) | **El reglamento del servicio.** Es lo que se estudia |
 | D.S. 213 de 2013 (D.O. 21-jun-2013) | Última modificación del 523 |
-| Res. Ex. 2.620 de 2023 (D.O. 19-dic-2023) | Norma de exámenes (examen en línea). **Derogó la Res. Ex. 765 de 2007**, que la página de Subtel todavía lista |
+| Res. Ex. 2.620 de 2023 (D.O. 19-dic-2023) | Norma de exámenes (examen en línea). **Derogó la Res. Ex. 765 de 2007** |
 | Res. Ex. 1228 de 2008, modificada por Res. Ex. 175 de 2014 | Distintivos de llamada |
 | Res. Ex. 176 de 2014 | Características técnicas de repetidoras y radiobalizas |
 | D.S. 127 de 2006, modificado por D.S. 192 de 2023 | Plan General de Uso del Espectro (define las bandas) |
@@ -158,7 +177,7 @@ El banco de preguntas lista para General, bajo 30 MHz: 160, 80, 40, 20, 17, 15, 
 | Prefijos especiales (los define la Subtel). Se usan **solo** en distintivos especiales (Res. 175) | **CB, XR y 3G** |
 
 - **Quién lo asigna:** la Subtel, según la nomenclatura del Reglamento de Radiocomunicaciones de la UIT y la norma técnica.
-- **Cuándo anunciarlo:** completo al comienzo y al término de cada comunicado (el banco dice «transmisión»), y **como máximo cada 15 minutos** (art. 44, que no distingue modos).
+- **Cuándo anunciarlo:** completo al comienzo y al término de cada comunicado (el banco dice «transmisión»), y **como máximo cada 15 minutos** (art. 44). El banco (pregunta 86) responde que vale en todos los modos.
 - **Si operas una estación ajena:** anuncias primero el distintivo de la **estación operada** y luego el **tuyo**.
 - **Uso:** el distintivo es personal. Solo lo usa el titular.
 - **Sufijo:** puede tener más de tres letras en distintivos especiales y de repetidoras (Res. 175).
@@ -210,10 +229,10 @@ El banco de preguntas lista para General, bajo 30 MHz: 160, 80, 40, 20, 17, 15, 
 ## 10. El examen (según Subtel, 2026)
 
 - **Formato (Res. Ex. 2.620 de 2023):** en línea y remoto. Una sola oportunidad, **45 minutos**, a cualquier hora del día fijado (entre las 00:01 y las 23:00).
-- **Inscripción:** en el Portal de Trámites de Subtel, durante el mes calendario anterior al examen. Por ejemplo, inscripción en noviembre de 2026, examen el **16-dic-2026**. Fechas que quedan en 2026: 25-nov y 16-dic.
+- **Inscripción:** en el Portal de Trámites de Subtel, durante el mes calendario anterior al examen. Por ejemplo, inscripción en diciembre de 2026, examen el **20-ene-2027**. Calendario 2027 publicado por Subtel: 20-ene, 17-feb, 24-mar, 28-abr, 26-may, 23-jun, 28-jul, 25-ago, 22-sep, 27-oct, 24-nov y 15-dic.
 - **Aprobación:** nota mínima ponderada de **60 %**, y al menos **50 puntos en la parte reglamentaria y 50 en la técnica**. Si no alcanzas el mínimo en una de las dos, reprobarás aunque el promedio sea mayor.
 - **Resultado:** Subtel lo informa dentro de las **24 horas** siguientes y se puede impugnar en **5 días**.
-- **Licencia:** se envía por correo dentro de **30 días** desde el examen, previo pago en la Tesorería (Aspirante exenta).
+- **Licencia:** se envía por correo dentro de **30 días** desde el examen, previo pago en la Tesorería (Aspirante exenta). Para Novicio, General y Superior llega un correo con el cobro, se paga en la TGR y luego se sube el recibo a la Oficina de Partes Virtual como «aclaración de pago radioaficionados». La licencia llega en PDF por correo.
 - **Preguntas por categoría:**
 
 | Categoría | Reglamentarias | Técnicas |
@@ -252,21 +271,21 @@ El banco de preguntas lista para General, bajo 30 MHz: 160, 80, 40, 20, 17, 15, 
 > - **Pregunta 27** (Novicio, móvil en VHF): ninguna de las opciones es 50 W, que es lo que dice el reglamento. Parece un error del banco.
 > - **Pregunta 30** (bandas del Novicio): las opciones son de una versión antigua. Ninguna calza con el art. 13 completo. Mira la 25, que sí incluye 10 MHz.
 > - **Pregunta 65** (idiomas extranjeros): el reglamento vigente ya no contiene esa regla, pero el banco todavía la pregunta. Si cae, la respuesta histórica es la opción B (países donde el idioma oficial no es el español).
-> - **Preguntas 72 y 73** (repetidoras atendidas): el decreto las define y las reglas finas están en la Res. 176, cuyo texto completo no se pudo abrir. Una fuente secundaria (no oficial) indica que solo las operan radioaficionados General o Superior, Radio Clubes y Círculos, en el domicilio autorizado, lo que calza con la opción B de la pregunta 72.
+> - **Preguntas 72 y 73** (repetidoras atendidas): el decreto las define y las reglas finas están en la Res. 176, cuyo texto completo no se pudo abrir. Una fuente secundaria (no oficial) indica que solo las operan radioaficionados General o Superior, Radio Clubes y Círculos, en el domicilio autorizado, lo que calza con la opción B de la pregunta 72 y con las opciones B y C de la 73.
 
 ### Limitaciones de esta versión
 
 - El PDF del banco de 2020 revisado **no trae clave de respuestas**. Las respuestas de esta chuleta salen del texto del reglamento, no del banco.
 - **No cubre las preguntas técnicas** (Apéndices B a E).
-- La BCN no cargó en vivo. Se usó una copia del texto consolidado generada por la BCN el 26-abr-2021 (última versión: 21-jun-2013). Subtel, en su página del 4-nov-2026, sigue listando el D.S. 213 como la última modificación, así que no hay indicios de cambios posteriores, pero no se pudo confirmar directamente en la BCN.
-- **No verificado en el texto oficial:** la distribución de preguntas por categoría (solo se confirmó que Superior tiene 6 reglamentarias), las 108 preguntas del Apéndice A y las columnas «material antiguo» de la tabla de cambios, salvo la vigencia del Aspirante y el paso de General a Superior (3 años, sin actuación destacada).
-- La página de Subtel todavía lista la Res. Ex. 765 como norma de exámenes, aunque la derogó la Res. Ex. 2.620 de 2023.
+- La BCN no cargó en vivo. Se usó una copia del texto consolidado generada por la BCN el 26-abr-2021 (última versión: 21-jun-2013). Subtel, en su página del 23-nov-2026, sigue listando el D.S. 213 como la última modificación, así que no hay indicios de cambios posteriores, pero no se pudo confirmar directamente en la BCN.
+- **No verificado en el texto oficial:** las columnas «material antiguo» de la tabla de cambios, salvo la vigencia del Aspirante y el paso de General a Superior (3 años, sin actuación destacada). La distribución de preguntas por categoría y las 108 preguntas del Apéndice A sí se confirmaron en la guía y el apéndice oficiales de Subtel.
+- La guía oficial del examen (Subtel, 2025) todavía se presenta como anexo de la Res. Ex. 765 de 2007, aunque la norma vigente es la Res. Ex. 2.620 de 2023. Las cantidades de preguntas que indica coinciden con las de esta chuleta.
 
 ### Dónde verificar
 
 El texto consolidado del D.S. 523 y las resoluciones están en leychile.cl (la Res. Ex. 2.620 también en el Diario Oficial del 19-dic-2023). Las normas, el calendario y los apéndices están en la página de Radioaficionados de subtel.gob.cl.
 
----
+<!-- pagebreak -->
 
 ## 12. Repaso rápido
 
@@ -286,3 +305,63 @@ El texto consolidado del D.S. 523 y las resoluciones están en leychile.cl (la R
 | **200 W** | HF móvil de General y Superior |
 
 **Prefijos:** Aspirante = **CD**, Novicio = **CA**, General = **CE**, Superior = **XQ**.
+
+<!-- pagebreak -->
+
+## 13. Fuentes consultadas
+
+Estos son los enlaces usados para la revisión. Los de la BCN (leychile.cl) no cargaron en el entorno donde se hizo la revisión, por eso el contenido del D.S. 523 se contrastó con la copia indicada en «Copias y fuentes de apoyo».
+
+### Normas y páginas oficiales
+
+- [Subtel: Servicios de Radioaficionados](https://www.subtel.gob.cl/inicio-concesionario/servicios-de-telecomunicaciones/servicios-de-radio-aficionados/): legislación, calendario de exámenes, trámites y formularios.
+- [Subtel: Guía del procedimiento para rendir el examen en línea (2025)](https://www.subtel.gob.cl/wp-content/uploads/2025/10/GUIA_2025_DEL_PROCEDIMIENTO_PARA_RENDIR.pdf): una sola oportunidad, 45 minutos y cantidad de preguntas por categoría.
+- [Subtel: Apéndice A, preguntas de reglamento (108 preguntas, 6-dic-2020)](https://www.subtel.gob.cl/wp-content/uploads/2020/12/Apendice_A_Preguntas_de_Reglamento_Aspirante_Novicio_General_Superior_20201206.pdf)
+- Apéndices técnicos (no revisados en esta chuleta): [B, Aspirante](https://www.subtel.gob.cl/wp-content/uploads/2020/12/Apendice_B_PREGUNTAS_TECNICAS_ASPIRANTE_20201206.pdf), [C, Novicio](https://www.subtel.gob.cl/wp-content/uploads/2020/12/Apendice_C_PREGUNTAS_TECNICAS_NOVICIO_20201206.pdf), [D, General](https://www.subtel.gob.cl/wp-content/uploads/2020/12/Apendice_D_PREGUNTAS_TECNICAS_GENERAL_20201206.pdf) y [E, Superior](https://www.subtel.gob.cl/wp-content/uploads/2020/12/Apendice_E_PREGUNTAS_TECNICAS_SUPERIOR_20201206.pdf).
+- [Subtel: Tabla de bandas actualizada 2025](https://www.subtel.gob.cl/wp-content/uploads/2025/06/Tabla_de_Bandas_Actualizada_2025.pdf) (Plan General de Uso del Espectro: D.S. 127 de 2006, modificado por el D.S. 192 de 2023).
+- [D.S. 523 de 2006, Reglamento del Servicio de Aficionados (BCN)](https://www.bcn.cl/leychile/navegar?idNorma=257890)
+- [D.S. 213 de 2013, que modifica el D.S. 523 (BCN)](https://www.bcn.cl/leychile/Navegar?idNorma=1052106&idParte=9360886)
+- [Res. Ex. 2.620 de 2023, norma de exámenes (BCN)](https://www.bcn.cl/leychile/navegar?idNorma=1199351) y su [publicación en el Diario Oficial del 19-dic-2023](https://www.diariooficial.interior.gob.cl/publicaciones/2023/12/19/43729/01/2422971.pdf)
+- [Res. Ex. 1228 de 2008, norma de distintivos de llamada, con la modificación de la Res. 175 (BCN)](https://www.bcn.cl/leychile/navegar?idNorma=280338)
+- [Res. Ex. 175 de 2014, que modifica la Res. 1228 (BCN)](https://www.bcn.cl/leychile/navegar?idNorma=1058518)
+- [Res. Ex. 176 de 2014, repetidoras y radiobalizas (BCN)](https://www.bcn.cl/leychile/navegar?idNorma=1058519)
+- [ChileAtiende: Examen para obtener una licencia de radioaficionados](https://www.chileatiende.gob.cl/fichas/3838-examen-para-obtener-una-licencia-de-radioaficionados)
+
+### Copias y fuentes de apoyo
+
+- [Texto consolidado del D.S. 523, copia generada por la BCN el 26-abr-2021](https://www.ce5ja.cl/wp-content/uploads/2021/04/DTO-523_27-ENE-2007.pdf) (alojada por un radio club).
+- [Texto refundido no oficial del D.S. 523, versión de 2007 (Subtel)](https://www.subtel.gob.cl/images/stories/articles/subtel/asocfile/ds_n523_2006.pdf): se usó para comparar con el material antiguo.
+- [Decreto 372 de 2000, reglamento anterior (BCN)](https://www.bcn.cl/leychile/navegar?i=150829)
+- Fuente secundaria, no oficial: [ce5rpp.cl, sección Radioafición](https://ce5rpp.cl/category/radioaficion/page/2/). Se usó solo para las preguntas 72 y 73 (repetidoras atendidas).
+
+---
+
+## 14. Enlaces útiles
+
+### Practicar para el examen
+
+- [CE3AA Radio Club de Chile](https://www.ce3aa.cl/licencia.html): Sitio del Radio Club de Chile, contiene un simulador del examen y mas informacion util
+
+- [RUFCOM: Practicar examen](https://rufcom.cl/practicar-examen.html): cuestionario con preguntas del banco de Subtel por categoría, en modo entrenamiento (corrección inmediata) o simulacro de 30 preguntas en 45 minutos.
+- [RUFCOM: Cómo empezar en la radioafición en Chile](https://rufcom.cl/licencias.html): guía de licencias, primeros pasos y primer comunicado.
+
+Son sitios no oficiales. Su banco puede tener erratas, así que ante una duda contrasta con los apéndices oficiales de Subtel (sección 13).
+
+### Trámites en Subtel
+
+- [Portal de Trámites: inscripción al examen](https://tramites.subtel.gob.cl/atencionciudadana/Inicio?login=true)
+- [Portal para rendir el examen en línea](http://tramites.subtel.gob.cl/solicitudRAfront/) (entra con RUT sin dígito verificador y la contraseña del portal; no sirve la Clave Única).
+- [Oficina de Partes Virtual de Subtel](https://publico.subtel.gob.cl/oficinadepartes-web/): renovaciones, duplicado de licencia, cambio de domicilio y aclaración de pago.
+- [Tesorería General de la República: pago del gravamen](https://tgr.cl/pago-de-impuestos-fiscales-y-aduaneros/)
+- Consultas a Subtel: radioaficionados@subtel.gob.cl
+
+## 15. Agradecimientos
+
+Se agradece a:
+
+- SUBTEL
+- Radio Club de Chile
+- RUFCOM 
+
+Por permitir usar su material subido a la web y se reconoce su autoria en las paginas y documentos utilizados
+
