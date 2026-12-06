@@ -2,7 +2,7 @@
 """Convierte la chuleta en Markdown a PDF A4 (reportlab).
 
 Uso: python3 md2pdf.py entrada.md salida.pdf
-Soporta: # ## ###, listas (con un nivel de anidado), tablas, citas (>),
+Soporta: # ## ###, listas (con anidado de cualquier nivel), tablas, citas (>),
 enlaces [texto](url) anclas internas [texto](#seccion) y omite lineas que enlazan a un .pdf local, negrita (**), codigo (`), reglas (---) y saltos de pagina con <!-- pagebreak -->.
 """
 import datetime

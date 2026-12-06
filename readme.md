@@ -12,6 +12,8 @@
 >
 > **Si estudiaste con material anterior a 2013** (banco de 2007 o apuntes viejos), ve primero a la sección 11: varias reglas cambiaron.
 
+> **Resumen no oficial.** Esta chuleta no tiene vínculo con Subtel. Ante cualquier diferencia, manda el texto oficial (fuentes en la sección 13).
+
 ## Contenido
 
 - [0. Marco normativo](#0-marco-normativo)
@@ -29,7 +31,7 @@
 - [12. Repaso rápido](#12-repaso-rápido)
 - [13. Fuentes consultadas](#13-fuentes-consultadas)
 - [14. Enlaces útiles](#14-enlaces-útiles)
-- [15. Agradecimientos](#15-Agradecimientos)
+- [15. Agradecimientos](#15-agradecimientos)
 
 ---
 
@@ -232,7 +234,7 @@ El banco de preguntas lista para General, bajo 30 MHz: 160, 80, 40, 20, 17, 15, 
 - **Inscripción:** en el Portal de Trámites de Subtel, durante el mes calendario anterior al examen. Por ejemplo, inscripción en diciembre de 2026, examen el **20-ene-2027**. Calendario 2027 publicado por Subtel: 20-ene, 17-feb, 24-mar, 28-abr, 26-may, 23-jun, 28-jul, 25-ago, 22-sep, 27-oct, 24-nov y 15-dic.
 - **Aprobación:** nota mínima ponderada de **60 %**, y al menos **50 puntos en la parte reglamentaria y 50 en la técnica**. Si no alcanzas el mínimo en una de las dos, reprobarás aunque el promedio sea mayor.
 - **Resultado:** Subtel lo informa dentro de las **24 horas** siguientes y se puede impugnar en **5 días**.
-- **Licencia:** se envía por correo dentro de **30 días** desde el examen, previo pago en la Tesorería (Aspirante exenta). Para Novicio, General y Superior llega un correo con el cobro, se paga en la TGR y luego se sube el recibo a la Oficina de Partes Virtual como «aclaración de pago radioaficionados». La licencia llega en PDF por correo.
+- **Licencia:** se envía por correo dentro de los **30 días hábiles** siguientes, siempre que hayas pagado en la Tesorería (Aspirante exenta). Para Novicio, General y Superior llega un correo con el cobro, se paga en la TGR y luego se sube el recibo a la Oficina de Partes Virtual como «aclaración de pago radioaficionados». La licencia llega en PDF por correo.
 - **Preguntas por categoría:**
 
 | Categoría | Reglamentarias | Técnicas |
@@ -243,7 +245,7 @@ El banco de preguntas lista para General, bajo 30 MHz: 160, 80, 40, 20, 17, 15, 
 | Superior | 6 | 24 |
 
 - **Banco de preguntas:** Apéndice A (reglamento, 108 preguntas) y Apéndices B a E (técnicas por categoría). Si Subtel los modifica, los publica con 3 meses de anticipación.
-- **Costo de la licencia:** Aspirante gratis. Novicio, General y Superior pagan 0,3 UTM en la Tesorería General de la República.
+- **Costo de la licencia:** Aspirante gratis. Novicio, General y Superior pagan 0,3 UTM en la Tesorería General de la República. Radio Club o Círculo: 0,60 UTM. Su estación repetidora: 0,75 UTM (ChileAtiende).
 - **Si tu licencia venció hace más de 1 año:** hay que rendir examen.
 - **Contacto:** radioaficionados@subtel.gob.cl.
 
@@ -340,7 +342,7 @@ Estos son los enlaces usados para la revisión. Los de la BCN (leychile.cl) no c
 
 ### Practicar para el examen
 
-- [CE3AA Radio Club de Chile](https://www.ce3aa.cl/licencia.html): Sitio del Radio Club de Chile, contiene un simulador del examen y mas informacion util
+- [CE3AA Radio Club de Chile](https://www.ce3aa.cl/licencia.html): sitio del Radio Club de Chile, con un simulador del examen y más información útil.
 
 - [RUFCOM: Practicar examen](https://rufcom.cl/practicar-examen.html): cuestionario con preguntas del banco de Subtel por categoría, en modo entrenamiento (corrección inmediata) o simulacro de 30 preguntas en 45 minutos.
 - [RUFCOM: Cómo empezar en la radioafición en Chile](https://rufcom.cl/licencias.html): guía de licencias, primeros pasos y primer comunicado.
@@ -361,7 +363,7 @@ Se agradece a:
 
 - SUBTEL
 - Radio Club de Chile
-- RUFCOM 
+- RUFCOM
 
-Por permitir usar su material subido a la web y se reconoce su autoria en las paginas y documentos utilizados
+Por el material público publicado en sus páginas, que sirvió de referencia. Los créditos de ese material corresponden a sus autores.
 
